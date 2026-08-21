@@ -12,7 +12,7 @@ export interface Item {
   providedIn: 'root'
 })
 export class ItemService {
-  private readonly apiUrl = 'http://localhost:3000/api/items';
+  private readonly apiUrl = '/api/items';
 
   constructor(private http: HttpClient) {}
 
